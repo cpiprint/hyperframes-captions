@@ -1,0 +1,1691 @@
+{
+  "width": 960,
+  "height": 540,
+  "fps": 30,
+  "grid": {
+    "cols": 48,
+    "rows": 27
+  },
+  "coverage": 49.2,
+  "subject": {
+    "colMinPct": 4.2,
+    "colMaxPct": 100,
+    "clearerSide": "left"
+  },
+  "zones": {
+    "largest": {
+      "xPct": 64.6,
+      "yPct": 0,
+      "wPct": 35.4,
+      "hPct": 48.1,
+      "areaPct": 17.1,
+      "px": {
+        "x": 620,
+        "y": 0,
+        "w": 340,
+        "h": 260
+      },
+      "meanLuma": 249,
+      "bright": true,
+      "peakLuma": 250
+    },
+    "left": {
+      "xPct": 0,
+      "yPct": 0,
+      "wPct": 33.3,
+      "hPct": 40.7,
+      "areaPct": 13.6,
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 220
+      },
+      "meanLuma": 247,
+      "bright": true,
+      "peakLuma": 247
+    },
+    "right": {
+      "xPct": 64.6,
+      "yPct": 0,
+      "wPct": 35.4,
+      "hPct": 48.1,
+      "areaPct": 17.1,
+      "px": {
+        "x": 620,
+        "y": 0,
+        "w": 340,
+        "h": 260
+      },
+      "meanLuma": 249,
+      "bright": true,
+      "peakLuma": 250
+    },
+    "top": {
+      "xPct": 64.6,
+      "yPct": 0,
+      "wPct": 35.4,
+      "hPct": 37,
+      "areaPct": 13.1,
+      "px": {
+        "x": 620,
+        "y": 0,
+        "w": 340,
+        "h": 200
+      },
+      "meanLuma": 248,
+      "bright": true,
+      "peakLuma": 250
+    },
+    "hugLeft": null,
+    "hugRight": null
+  },
+  "heroAnchor": {
+    "centerXPct": 52.1,
+    "plane": {
+      "xPct": 6,
+      "yPct": 12,
+      "wPct": 92,
+      "align": "center"
+    },
+    "bandLuma": 245,
+    "washoutRisk": true,
+    "note": "Place the ONE big hero here (centered on the subject); the head/torso occludes its middle (~30-55%) — that is the embed. Do NOT put the hero in a clean zone. ⚠ BAND IS BRIGHT (luma 245): cream/screen text will wash out — lower the hero onto the darker subject body, or use a template/mode with opaque text."
+  },
+  "heroBands": {
+    "feasible": true,
+    "best": {
+      "topPct": 44.4,
+      "occPct": 44.9,
+      "bgLuma": 219
+    },
+    "profile": [
+      {
+        "topPct": 0,
+        "occPct": 18.2,
+        "bgLuma": 237
+      },
+      {
+        "topPct": 3.7,
+        "occPct": 22.2,
+        "bgLuma": 230
+      },
+      {
+        "topPct": 7.4,
+        "occPct": 25,
+        "bgLuma": 224
+      },
+      {
+        "topPct": 11.1,
+        "occPct": 26.1,
+        "bgLuma": 221
+      },
+      {
+        "topPct": 14.8,
+        "occPct": 26.7,
+        "bgLuma": 222
+      },
+      {
+        "topPct": 18.5,
+        "occPct": 26.7,
+        "bgLuma": 224
+      },
+      {
+        "topPct": 22.2,
+        "occPct": 25.6,
+        "bgLuma": 227
+      },
+      {
+        "topPct": 25.9,
+        "occPct": 23.9,
+        "bgLuma": 232
+      },
+      {
+        "topPct": 29.6,
+        "occPct": 22.7,
+        "bgLuma": 235
+      },
+      {
+        "topPct": 33.3,
+        "occPct": 21,
+        "bgLuma": 237
+      },
+      {
+        "topPct": 37,
+        "occPct": 23.3,
+        "bgLuma": 237
+      },
+      {
+        "topPct": 40.7,
+        "occPct": 32.4,
+        "bgLuma": 231
+      },
+      {
+        "topPct": 44.4,
+        "occPct": 44.9,
+        "bgLuma": 219
+      },
+      {
+        "topPct": 48.1,
+        "occPct": 60.8,
+        "bgLuma": 201
+      },
+      {
+        "topPct": 51.9,
+        "occPct": 73.3,
+        "bgLuma": 183
+      },
+      {
+        "topPct": 55.6,
+        "occPct": 80.7,
+        "bgLuma": 169
+      },
+      {
+        "topPct": 59.3,
+        "occPct": 84.7,
+        "bgLuma": 161
+      },
+      {
+        "topPct": 63,
+        "occPct": 85.2,
+        "bgLuma": 157
+      },
+      {
+        "topPct": 66.7,
+        "occPct": 85.8,
+        "bgLuma": 153
+      },
+      {
+        "topPct": 70.4,
+        "occPct": 87.5,
+        "bgLuma": 150
+      },
+      {
+        "topPct": 74.1,
+        "occPct": 90.3,
+        "bgLuma": 146
+      },
+      {
+        "topPct": 77.8,
+        "occPct": 93.2,
+        "bgLuma": 145
+      },
+      {
+        "topPct": 81.5,
+        "occPct": 94.9,
+        "bgLuma": 146
+      },
+      {
+        "topPct": 85.2,
+        "occPct": 95.5,
+        "bgLuma": 146
+      }
+    ]
+  },
+  "recommendation": "embed",
+  "palette": {
+    "dominant": [
+      {
+        "hex": "#fbfbfa",
+        "sharePct": 88.4
+      },
+      {
+        "hex": "#cdcecf",
+        "sharePct": 6.8
+      },
+      {
+        "hex": "#e7d9d3",
+        "sharePct": 2.1
+      }
+    ],
+    "accentSuggestion": null,
+    "temperature": "warm"
+  },
+  "optics": {
+    "bgSharpness": 10.08,
+    "subjSharpness": 81.67,
+    "sharpnessRatio": 0.123,
+    "suggestedTextBlurPx": 1.6
+  },
+  "lighting": {
+    "lightFrom": "above",
+    "shadow": {
+      "dx": -1,
+      "dy": 5
+    }
+  },
+  "windows": [
+    {
+      "in": 0.25,
+      "out": 1.15,
+      "text": "Hey guys, what's going on?",
+      "coverage": 32.4,
+      "recommendation": "embed",
+      "clearerSide": "left",
+      "zones": {
+        "largest": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 74.1,
+          "areaPct": 21.6,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 400
+          },
+          "meanLuma": 253,
+          "bright": true,
+          "peakLuma": 253
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 18.8,
+          "hPct": 100,
+          "areaPct": 18.8,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 180,
+            "h": 540
+          },
+          "meanLuma": 240,
+          "bright": true,
+          "peakLuma": 240
+        },
+        "right": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 74.1,
+          "areaPct": 21.6,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 400
+          },
+          "meanLuma": 253,
+          "bright": true,
+          "peakLuma": 253
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 248,
+          "bright": true,
+          "peakLuma": 248
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 3.7,
+          "wPct": 16.7,
+          "hPct": 44.4,
+          "areaPct": 7.4,
+          "px": {
+            "x": 20,
+            "y": 20,
+            "w": 160,
+            "h": 240
+          },
+          "meanLuma": 250,
+          "bright": true,
+          "peakLuma": 250,
+          "align": "right"
+        },
+        "hugRight": null
+      }
+    },
+    {
+      "in": 1.21,
+      "out": 3.17,
+      "text": "Welcome to the Neverlosing Crypto Formula.",
+      "coverage": 37,
+      "recommendation": "embed",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 55.6,
+          "areaPct": 19.7,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 300
+          },
+          "meanLuma": 250,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 33.3,
+          "hPct": 48.1,
+          "areaPct": 16,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 260
+          },
+          "meanLuma": 248,
+          "bright": true,
+          "peakLuma": 248
+        },
+        "right": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 55.6,
+          "areaPct": 19.7,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 300
+          },
+          "meanLuma": 250,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 250
+        },
+        "hugLeft": null,
+        "hugRight": {
+          "xPct": 87.5,
+          "yPct": 3.7,
+          "wPct": 10.4,
+          "hPct": 44.4,
+          "areaPct": 4.6,
+          "px": {
+            "x": 840,
+            "y": 20,
+            "w": 100,
+            "h": 240
+          },
+          "meanLuma": 254,
+          "bright": true,
+          "peakLuma": 254,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 3.23,
+      "out": 5.56,
+      "text": "And welcome to the module number one.",
+      "coverage": 33.1,
+      "recommendation": "embed",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 75,
+          "yPct": 0,
+          "wPct": 25,
+          "hPct": 100,
+          "areaPct": 25,
+          "px": {
+            "x": 720,
+            "y": 0,
+            "w": 240,
+            "h": 540
+          },
+          "meanLuma": 248,
+          "bright": true,
+          "peakLuma": 250
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 33.3,
+          "hPct": 48.1,
+          "areaPct": 16,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 260
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 248
+        },
+        "right": {
+          "xPct": 75,
+          "yPct": 0,
+          "wPct": 25,
+          "hPct": 100,
+          "areaPct": 25,
+          "px": {
+            "x": 720,
+            "y": 0,
+            "w": 240,
+            "h": 540
+          },
+          "meanLuma": 248,
+          "bright": true,
+          "peakLuma": 250
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 248,
+          "bright": true,
+          "peakLuma": 249
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 0,
+          "wPct": 12.5,
+          "hPct": 44.4,
+          "areaPct": 5.6,
+          "px": {
+            "x": 20,
+            "y": 0,
+            "w": 120,
+            "h": 240
+          },
+          "meanLuma": 245,
+          "bright": true,
+          "peakLuma": 246,
+          "align": "right"
+        },
+        "hugRight": {
+          "xPct": 75,
+          "yPct": 0,
+          "wPct": 22.9,
+          "hPct": 44.4,
+          "areaPct": 10.2,
+          "px": {
+            "x": 720,
+            "y": 0,
+            "w": 220,
+            "h": 240
+          },
+          "meanLuma": 252,
+          "bright": true,
+          "peakLuma": 253,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 5.66,
+      "out": 8.64,
+      "text": "In module number one, we're going to start with ",
+      "coverage": 31.5,
+      "recommendation": "embed",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 77.1,
+          "yPct": 0,
+          "wPct": 22.9,
+          "hPct": 100,
+          "areaPct": 22.9,
+          "px": {
+            "x": 740,
+            "y": 0,
+            "w": 220,
+            "h": 540
+          },
+          "meanLuma": 250,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 16.7,
+          "hPct": 100,
+          "areaPct": 16.7,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 540
+          },
+          "meanLuma": 245,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "right": {
+          "xPct": 77.1,
+          "yPct": 0,
+          "wPct": 22.9,
+          "hPct": 100,
+          "areaPct": 22.9,
+          "px": {
+            "x": 740,
+            "y": 0,
+            "w": 220,
+            "h": 540
+          },
+          "meanLuma": 250,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 249
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 3.7,
+          "wPct": 14.6,
+          "hPct": 44.4,
+          "areaPct": 6.5,
+          "px": {
+            "x": 20,
+            "y": 20,
+            "w": 140,
+            "h": 240
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 249,
+          "align": "right"
+        },
+        "hugRight": {
+          "xPct": 77.1,
+          "yPct": 3.7,
+          "wPct": 20.8,
+          "hPct": 44.4,
+          "areaPct": 9.3,
+          "px": {
+            "x": 740,
+            "y": 20,
+            "w": 200,
+            "h": 240
+          },
+          "meanLuma": 254,
+          "bright": true,
+          "peakLuma": 254,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 8.76,
+      "out": 10.58,
+      "text": "And I'm going to take you through some basic stu",
+      "coverage": 31.3,
+      "recommendation": "embed",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 72.9,
+          "yPct": 0,
+          "wPct": 27.1,
+          "hPct": 100,
+          "areaPct": 27.1,
+          "px": {
+            "x": 700,
+            "y": 0,
+            "w": 260,
+            "h": 540
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 248
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 31.3,
+          "hPct": 51.9,
+          "areaPct": 16.2,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 300,
+            "h": 280
+          },
+          "meanLuma": 248,
+          "bright": true,
+          "peakLuma": 248
+        },
+        "right": {
+          "xPct": 72.9,
+          "yPct": 0,
+          "wPct": 27.1,
+          "hPct": 100,
+          "areaPct": 27.1,
+          "px": {
+            "x": 700,
+            "y": 0,
+            "w": 260,
+            "h": 540
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 248
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 250
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 3.7,
+          "wPct": 12.5,
+          "hPct": 44.4,
+          "areaPct": 5.6,
+          "px": {
+            "x": 20,
+            "y": 20,
+            "w": 120,
+            "h": 240
+          },
+          "meanLuma": 248,
+          "bright": true,
+          "peakLuma": 249,
+          "align": "right"
+        },
+        "hugRight": {
+          "xPct": 72.9,
+          "yPct": 3.7,
+          "wPct": 25,
+          "hPct": 44.4,
+          "areaPct": 11.1,
+          "px": {
+            "x": 700,
+            "y": 20,
+            "w": 240,
+            "h": 240
+          },
+          "meanLuma": 254,
+          "bright": true,
+          "peakLuma": 254,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 10.94,
+      "out": 12.08,
+      "text": "What is cryptocurrency?",
+      "coverage": 26.9,
+      "recommendation": "embed",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 68.8,
+          "yPct": 0,
+          "wPct": 31.3,
+          "hPct": 85.2,
+          "areaPct": 26.6,
+          "px": {
+            "x": 660,
+            "y": 0,
+            "w": 300,
+            "h": 460
+          },
+          "meanLuma": 251,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 18.8,
+          "hPct": 100,
+          "areaPct": 18.8,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 180,
+            "h": 540
+          },
+          "meanLuma": 246,
+          "bright": true,
+          "peakLuma": 246
+        },
+        "right": {
+          "xPct": 68.8,
+          "yPct": 0,
+          "wPct": 31.3,
+          "hPct": 85.2,
+          "areaPct": 26.6,
+          "px": {
+            "x": 660,
+            "y": 0,
+            "w": 300,
+            "h": 460
+          },
+          "meanLuma": 251,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "top": {
+          "xPct": 60.4,
+          "yPct": 0,
+          "wPct": 39.6,
+          "hPct": 37,
+          "areaPct": 14.7,
+          "px": {
+            "x": 580,
+            "y": 0,
+            "w": 380,
+            "h": 200
+          },
+          "meanLuma": 245,
+          "bright": true,
+          "peakLuma": 245
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 7.4,
+          "wPct": 16.7,
+          "hPct": 40.7,
+          "areaPct": 6.8,
+          "px": {
+            "x": 20,
+            "y": 40,
+            "w": 160,
+            "h": 220
+          },
+          "meanLuma": 251,
+          "bright": true,
+          "peakLuma": 251,
+          "align": "right"
+        },
+        "hugRight": {
+          "xPct": 79.2,
+          "yPct": 7.4,
+          "wPct": 18.8,
+          "hPct": 40.7,
+          "areaPct": 7.6,
+          "px": {
+            "x": 760,
+            "y": 40,
+            "w": 180,
+            "h": 220
+          },
+          "meanLuma": 254,
+          "bright": true,
+          "peakLuma": 254,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 12.16,
+      "out": 14.86,
+      "text": "Especially Bitcoin, we're going to focus on that",
+      "coverage": 31.2,
+      "recommendation": "embed",
+      "clearerSide": "left",
+      "zones": {
+        "largest": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 77.8,
+          "areaPct": 22.7,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 420
+          },
+          "meanLuma": 253,
+          "bright": true,
+          "peakLuma": 253
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 18.8,
+          "hPct": 100,
+          "areaPct": 18.8,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 180,
+            "h": 540
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "right": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 77.8,
+          "areaPct": 22.7,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 420
+          },
+          "meanLuma": 253,
+          "bright": true,
+          "peakLuma": 253
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 248,
+          "bright": true,
+          "peakLuma": 249
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 3.7,
+          "wPct": 16.7,
+          "hPct": 44.4,
+          "areaPct": 7.4,
+          "px": {
+            "x": 20,
+            "y": 20,
+            "w": 160,
+            "h": 240
+          },
+          "meanLuma": 250,
+          "bright": true,
+          "peakLuma": 250,
+          "align": "right"
+        },
+        "hugRight": null
+      }
+    },
+    {
+      "in": 15.35,
+      "out": 17.89,
+      "text": "And how to use them, where you can use them.",
+      "coverage": 34.6,
+      "recommendation": "embed",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 77.1,
+          "yPct": 0,
+          "wPct": 22.9,
+          "hPct": 92.6,
+          "areaPct": 21.2,
+          "px": {
+            "x": 740,
+            "y": 0,
+            "w": 220,
+            "h": 500
+          },
+          "meanLuma": 252,
+          "bright": true,
+          "peakLuma": 253
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 33.3,
+          "hPct": 44.4,
+          "areaPct": 14.8,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 240
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "right": {
+          "xPct": 77.1,
+          "yPct": 0,
+          "wPct": 22.9,
+          "hPct": 92.6,
+          "areaPct": 21.2,
+          "px": {
+            "x": 740,
+            "y": 0,
+            "w": 220,
+            "h": 500
+          },
+          "meanLuma": 252,
+          "bright": true,
+          "peakLuma": 253
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 248
+        },
+        "hugLeft": null,
+        "hugRight": {
+          "xPct": 81.3,
+          "yPct": 3.7,
+          "wPct": 16.7,
+          "hPct": 44.4,
+          "areaPct": 7.4,
+          "px": {
+            "x": 780,
+            "y": 20,
+            "w": 160,
+            "h": 240
+          },
+          "meanLuma": 254,
+          "bright": true,
+          "peakLuma": 254,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 17.99,
+      "out": 19.09,
+      "text": "A lot of basic stuff.",
+      "coverage": 26.4,
+      "recommendation": "embed",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 72.9,
+          "yPct": 0,
+          "wPct": 27.1,
+          "hPct": 100,
+          "areaPct": 27.1,
+          "px": {
+            "x": 700,
+            "y": 0,
+            "w": 260,
+            "h": 540
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 22.9,
+          "hPct": 92.6,
+          "areaPct": 21.2,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 220,
+            "h": 500
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 249
+        },
+        "right": {
+          "xPct": 72.9,
+          "yPct": 0,
+          "wPct": 27.1,
+          "hPct": 100,
+          "areaPct": 27.1,
+          "px": {
+            "x": 700,
+            "y": 0,
+            "w": 260,
+            "h": 540
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "top": {
+          "xPct": 56.3,
+          "yPct": 0,
+          "wPct": 43.8,
+          "hPct": 37,
+          "areaPct": 16.2,
+          "px": {
+            "x": 540,
+            "y": 0,
+            "w": 420,
+            "h": 200
+          },
+          "meanLuma": 244,
+          "bright": true,
+          "peakLuma": 244
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 7.4,
+          "wPct": 18.8,
+          "hPct": 40.7,
+          "areaPct": 7.6,
+          "px": {
+            "x": 20,
+            "y": 40,
+            "w": 180,
+            "h": 220
+          },
+          "meanLuma": 251,
+          "bright": true,
+          "peakLuma": 251,
+          "align": "right"
+        },
+        "hugRight": {
+          "xPct": 72.9,
+          "yPct": 7.4,
+          "wPct": 25,
+          "hPct": 40.7,
+          "areaPct": 10.2,
+          "px": {
+            "x": 700,
+            "y": 40,
+            "w": 240,
+            "h": 220
+          },
+          "meanLuma": 254,
+          "bright": true,
+          "peakLuma": 254,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 19.13,
+      "out": 20.81,
+      "text": "And also, what's the applications of it?",
+      "coverage": 29.9,
+      "recommendation": "embed",
+      "clearerSide": "left",
+      "zones": {
+        "largest": {
+          "xPct": 72.9,
+          "yPct": 0,
+          "wPct": 27.1,
+          "hPct": 88.9,
+          "areaPct": 24.1,
+          "px": {
+            "x": 700,
+            "y": 0,
+            "w": 260,
+            "h": 480
+          },
+          "meanLuma": 251,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 18.8,
+          "hPct": 100,
+          "areaPct": 18.8,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 180,
+            "h": 540
+          },
+          "meanLuma": 246,
+          "bright": true,
+          "peakLuma": 246
+        },
+        "right": {
+          "xPct": 72.9,
+          "yPct": 0,
+          "wPct": 27.1,
+          "hPct": 88.9,
+          "areaPct": 24.1,
+          "px": {
+            "x": 700,
+            "y": 0,
+            "w": 260,
+            "h": 480
+          },
+          "meanLuma": 251,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 3.7,
+          "wPct": 16.7,
+          "hPct": 44.4,
+          "areaPct": 7.4,
+          "px": {
+            "x": 20,
+            "y": 20,
+            "w": 160,
+            "h": 240
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 249,
+          "align": "right"
+        },
+        "hugRight": {
+          "xPct": 83.3,
+          "yPct": 3.7,
+          "wPct": 14.6,
+          "hPct": 44.4,
+          "areaPct": 6.5,
+          "px": {
+            "x": 800,
+            "y": 20,
+            "w": 140,
+            "h": 240
+          },
+          "meanLuma": 254,
+          "bright": true,
+          "peakLuma": 254,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 21.09,
+      "out": 22.51,
+      "text": "Not just Bitcoin, but anything else.",
+      "coverage": 32.1,
+      "recommendation": "embed",
+      "clearerSide": "left",
+      "zones": {
+        "largest": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 77.8,
+          "areaPct": 22.7,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 420
+          },
+          "meanLuma": 251,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 18.8,
+          "hPct": 100,
+          "areaPct": 18.8,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 180,
+            "h": 540
+          },
+          "meanLuma": 246,
+          "bright": true,
+          "peakLuma": 246
+        },
+        "right": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 77.8,
+          "areaPct": 22.7,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 420
+          },
+          "meanLuma": 251,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "top": {
+          "xPct": 60.4,
+          "yPct": 0,
+          "wPct": 39.6,
+          "hPct": 37,
+          "areaPct": 14.7,
+          "px": {
+            "x": 580,
+            "y": 0,
+            "w": 380,
+            "h": 200
+          },
+          "meanLuma": 244,
+          "bright": true,
+          "peakLuma": 244
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 3.7,
+          "wPct": 16.7,
+          "hPct": 44.4,
+          "areaPct": 7.4,
+          "px": {
+            "x": 20,
+            "y": 20,
+            "w": 160,
+            "h": 240
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 249,
+          "align": "right"
+        },
+        "hugRight": null
+      }
+    },
+    {
+      "in": 22.55,
+      "out": 27.42,
+      "text": "Because in this course, mainly, I know a lot of ",
+      "coverage": 30.1,
+      "recommendation": "embed",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 72.9,
+          "yPct": 0,
+          "wPct": 27.1,
+          "hPct": 100,
+          "areaPct": 27.1,
+          "px": {
+            "x": 700,
+            "y": 0,
+            "w": 260,
+            "h": 540
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 16.7,
+          "hPct": 100,
+          "areaPct": 16.7,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 540
+          },
+          "meanLuma": 245,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "right": {
+          "xPct": 72.9,
+          "yPct": 0,
+          "wPct": 27.1,
+          "hPct": 100,
+          "areaPct": 27.1,
+          "px": {
+            "x": 700,
+            "y": 0,
+            "w": 260,
+            "h": 540
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 251
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 250
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 3.7,
+          "wPct": 14.6,
+          "hPct": 44.4,
+          "areaPct": 6.5,
+          "px": {
+            "x": 20,
+            "y": 20,
+            "w": 140,
+            "h": 240
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 250,
+          "align": "right"
+        },
+        "hugRight": {
+          "xPct": 72.9,
+          "yPct": 3.7,
+          "wPct": 25,
+          "hPct": 44.4,
+          "areaPct": 11.1,
+          "px": {
+            "x": 700,
+            "y": 20,
+            "w": 240,
+            "h": 240
+          },
+          "meanLuma": 254,
+          "bright": true,
+          "peakLuma": 254,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 27.44,
+      "out": 28.5,
+      "text": "And that's what we're going to talk about.",
+      "coverage": 29.3,
+      "recommendation": "embed",
+      "clearerSide": "left",
+      "zones": {
+        "largest": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 85.2,
+          "areaPct": 24.8,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 460
+          },
+          "meanLuma": 250,
+          "bright": true,
+          "peakLuma": 250
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 18.8,
+          "hPct": 100,
+          "areaPct": 18.8,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 180,
+            "h": 540
+          },
+          "meanLuma": 245,
+          "bright": true,
+          "peakLuma": 245
+        },
+        "right": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 85.2,
+          "areaPct": 24.8,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 460
+          },
+          "meanLuma": 250,
+          "bright": true,
+          "peakLuma": 250
+        },
+        "top": {
+          "xPct": 58.3,
+          "yPct": 0,
+          "wPct": 41.7,
+          "hPct": 37,
+          "areaPct": 15.4,
+          "px": {
+            "x": 560,
+            "y": 0,
+            "w": 400,
+            "h": 200
+          },
+          "meanLuma": 247,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 3.7,
+          "wPct": 16.7,
+          "hPct": 44.4,
+          "areaPct": 7.4,
+          "px": {
+            "x": 20,
+            "y": 20,
+            "w": 160,
+            "h": 240
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 249,
+          "align": "right"
+        },
+        "hugRight": {
+          "xPct": 85.4,
+          "yPct": 3.7,
+          "wPct": 12.5,
+          "hPct": 44.4,
+          "areaPct": 5.6,
+          "px": {
+            "x": 820,
+            "y": 20,
+            "w": 120,
+            "h": 240
+          },
+          "meanLuma": 254,
+          "bright": true,
+          "peakLuma": 254,
+          "align": "left"
+        }
+      }
+    },
+    {
+      "in": 28.56,
+      "out": 29.84,
+      "text": "But it's important.",
+      "coverage": 29.5,
+      "recommendation": "embed",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 100,
+          "areaPct": 29.2,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 540
+          },
+          "meanLuma": 246,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 16.7,
+          "hPct": 100,
+          "areaPct": 16.7,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 540
+          },
+          "meanLuma": 245,
+          "bright": true,
+          "peakLuma": 246
+        },
+        "right": {
+          "xPct": 70.8,
+          "yPct": 0,
+          "wPct": 29.2,
+          "hPct": 100,
+          "areaPct": 29.2,
+          "px": {
+            "x": 680,
+            "y": 0,
+            "w": 280,
+            "h": 540
+          },
+          "meanLuma": 246,
+          "bright": true,
+          "peakLuma": 247
+        },
+        "top": {
+          "xPct": 64.6,
+          "yPct": 0,
+          "wPct": 35.4,
+          "hPct": 37,
+          "areaPct": 13.1,
+          "px": {
+            "x": 620,
+            "y": 0,
+            "w": 340,
+            "h": 200
+          },
+          "meanLuma": 248,
+          "bright": true,
+          "peakLuma": 248
+        },
+        "hugLeft": {
+          "xPct": 2.1,
+          "yPct": 3.7,
+          "wPct": 14.6,
+          "hPct": 44.4,
+          "areaPct": 6.5,
+          "px": {
+            "x": 20,
+            "y": 20,
+            "w": 140,
+            "h": 240
+          },
+          "meanLuma": 249,
+          "bright": true,
+          "peakLuma": 249,
+          "align": "right"
+        },
+        "hugRight": {
+          "xPct": 70.8,
+          "yPct": 3.7,
+          "wPct": 27.1,
+          "hPct": 44.4,
+          "areaPct": 12,
+          "px": {
+            "x": 680,
+            "y": 20,
+            "w": 260,
+            "h": 240
+          },
+          "meanLuma": 252,
+          "bright": true,
+          "peakLuma": 252,
+          "align": "left"
+        }
+      }
+    }
+  ]
+}

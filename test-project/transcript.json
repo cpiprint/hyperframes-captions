@@ -1,0 +1,133 @@
+{
+  "text": "The future of video editing is here. Hyperframes makes it possible to create cinematic captions automatically from any talking head video.",
+  "language_code": "en",
+  "engine": "whisperx(small+wav2vec2)",
+  "words": [
+    {
+      "text": "The",
+      "start": 0.031,
+      "end": 0.111,
+      "type": "word"
+    },
+    {
+      "text": "future",
+      "start": 0.172,
+      "end": 0.533,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 0.573,
+      "end": 0.634,
+      "type": "word"
+    },
+    {
+      "text": "video",
+      "start": 0.674,
+      "end": 1.036,
+      "type": "word"
+    },
+    {
+      "text": "editing",
+      "start": 1.096,
+      "end": 1.377,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 1.437,
+      "end": 1.518,
+      "type": "word"
+    },
+    {
+      "text": "here.",
+      "start": 1.578,
+      "end": 1.799,
+      "type": "word"
+    },
+    {
+      "text": "Hyperframes",
+      "start": 2.121,
+      "end": 2.804,
+      "type": "word"
+    },
+    {
+      "text": "makes",
+      "start": 2.864,
+      "end": 3.125,
+      "type": "word"
+    },
+    {
+      "text": "it",
+      "start": 3.185,
+      "end": 3.266,
+      "type": "word"
+    },
+    {
+      "text": "possible",
+      "start": 3.306,
+      "end": 3.768,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 3.808,
+      "end": 3.909,
+      "type": "word"
+    },
+    {
+      "text": "create",
+      "start": 3.969,
+      "end": 4.31,
+      "type": "word"
+    },
+    {
+      "text": "cinematic",
+      "start": 4.351,
+      "end": 4.893,
+      "type": "word"
+    },
+    {
+      "text": "captions",
+      "start": 4.953,
+      "end": 5.436,
+      "type": "word"
+    },
+    {
+      "text": "automatically",
+      "start": 5.516,
+      "end": 6.139,
+      "type": "word"
+    },
+    {
+      "text": "from",
+      "start": 6.179,
+      "end": 6.32,
+      "type": "word"
+    },
+    {
+      "text": "any",
+      "start": 6.4,
+      "end": 6.541,
+      "type": "word"
+    },
+    {
+      "text": "talking",
+      "start": 6.601,
+      "end": 6.983,
+      "type": "word"
+    },
+    {
+      "text": "head",
+      "start": 7.043,
+      "end": 7.204,
+      "type": "word"
+    },
+    {
+      "text": "video.",
+      "start": 7.224,
+      "end": 7.666,
+      "type": "word"
+    }
+  ]
+}

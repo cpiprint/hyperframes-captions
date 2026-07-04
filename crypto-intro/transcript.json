@@ -1,0 +1,691 @@
+{
+  "text": "Hey guys, what's going on? Welcome to the Neverlosing Crypto Formula. And welcome to the module number one. In module number one, we're going to start with some basic stuff. And I'm going to take you through some basic stuff. What is cryptocurrency? Especially Bitcoin, we're going to focus on that a little bit too. And how to use them, where you can use them. A lot of basic stuff. And also, what's the applications of it? Not just Bitcoin, but anything else. Because in this course, mainly, I know a lot of you are here to just make money off of cryptocurrencies. And that's what we're going to talk about. But it's important.",
+  "language_code": "en",
+  "engine": "whisperx(small+wav2vec2)",
+  "words": [
+    {
+      "text": "Hey",
+      "start": 0.251,
+      "end": 0.351,
+      "type": "word"
+    },
+    {
+      "text": "guys,",
+      "start": 0.371,
+      "end": 0.551,
+      "type": "word"
+    },
+    {
+      "text": "what's",
+      "start": 0.571,
+      "end": 0.732,
+      "type": "word"
+    },
+    {
+      "text": "going",
+      "start": 0.772,
+      "end": 0.972,
+      "type": "word"
+    },
+    {
+      "text": "on?",
+      "start": 1.032,
+      "end": 1.152,
+      "type": "word"
+    },
+    {
+      "text": "Welcome",
+      "start": 1.212,
+      "end": 1.552,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 1.572,
+      "end": 1.672,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 1.692,
+      "end": 1.753,
+      "type": "word"
+    },
+    {
+      "text": "Neverlosing",
+      "start": 1.813,
+      "end": 2.333,
+      "type": "word"
+    },
+    {
+      "text": "Crypto",
+      "start": 2.393,
+      "end": 2.713,
+      "type": "word"
+    },
+    {
+      "text": "Formula.",
+      "start": 2.753,
+      "end": 3.174,
+      "type": "word"
+    },
+    {
+      "text": "And",
+      "start": 3.234,
+      "end": 3.334,
+      "type": "word"
+    },
+    {
+      "text": "welcome",
+      "start": 3.414,
+      "end": 3.874,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 3.894,
+      "end": 4.015,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 4.035,
+      "end": 4.115,
+      "type": "word"
+    },
+    {
+      "text": "module",
+      "start": 4.215,
+      "end": 4.675,
+      "type": "word"
+    },
+    {
+      "text": "number",
+      "start": 4.875,
+      "end": 5.196,
+      "type": "word"
+    },
+    {
+      "text": "one.",
+      "start": 5.436,
+      "end": 5.556,
+      "type": "word"
+    },
+    {
+      "text": "In",
+      "start": 5.656,
+      "end": 5.736,
+      "type": "word"
+    },
+    {
+      "text": "module",
+      "start": 5.816,
+      "end": 6.116,
+      "type": "word"
+    },
+    {
+      "text": "number",
+      "start": 6.136,
+      "end": 6.377,
+      "type": "word"
+    },
+    {
+      "text": "one,",
+      "start": 6.497,
+      "end": 6.617,
+      "type": "word"
+    },
+    {
+      "text": "we're",
+      "start": 6.857,
+      "end": 6.957,
+      "type": "word"
+    },
+    {
+      "text": "going",
+      "start": 6.977,
+      "end": 7.097,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 7.117,
+      "end": 7.177,
+      "type": "word"
+    },
+    {
+      "text": "start",
+      "start": 7.197,
+      "end": 7.378,
+      "type": "word"
+    },
+    {
+      "text": "with",
+      "start": 7.418,
+      "end": 7.518,
+      "type": "word"
+    },
+    {
+      "text": "some",
+      "start": 7.558,
+      "end": 7.678,
+      "type": "word"
+    },
+    {
+      "text": "basic",
+      "start": 7.758,
+      "end": 8.238,
+      "type": "word"
+    },
+    {
+      "text": "stuff.",
+      "start": 8.298,
+      "end": 8.639,
+      "type": "word"
+    },
+    {
+      "text": "And",
+      "start": 8.759,
+      "end": 8.859,
+      "type": "word"
+    },
+    {
+      "text": "I'm",
+      "start": 8.919,
+      "end": 9.019,
+      "type": "word"
+    },
+    {
+      "text": "going",
+      "start": 9.039,
+      "end": 9.159,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 9.179,
+      "end": 9.219,
+      "type": "word"
+    },
+    {
+      "text": "take",
+      "start": 9.239,
+      "end": 9.359,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 9.379,
+      "end": 9.439,
+      "type": "word"
+    },
+    {
+      "text": "through",
+      "start": 9.459,
+      "end": 9.62,
+      "type": "word"
+    },
+    {
+      "text": "some",
+      "start": 9.66,
+      "end": 9.76,
+      "type": "word"
+    },
+    {
+      "text": "basic",
+      "start": 9.8,
+      "end": 10.16,
+      "type": "word"
+    },
+    {
+      "text": "stuff.",
+      "start": 10.2,
+      "end": 10.58,
+      "type": "word"
+    },
+    {
+      "text": "What",
+      "start": 10.941,
+      "end": 11.101,
+      "type": "word"
+    },
+    {
+      "text": "is",
+      "start": 11.161,
+      "end": 11.241,
+      "type": "word"
+    },
+    {
+      "text": "cryptocurrency?",
+      "start": 11.301,
+      "end": 12.082,
+      "type": "word"
+    },
+    {
+      "text": "Especially",
+      "start": 12.162,
+      "end": 12.622,
+      "type": "word"
+    },
+    {
+      "text": "Bitcoin,",
+      "start": 12.682,
+      "end": 13.203,
+      "type": "word"
+    },
+    {
+      "text": "we're",
+      "start": 13.223,
+      "end": 13.323,
+      "type": "word"
+    },
+    {
+      "text": "going",
+      "start": 13.343,
+      "end": 13.443,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 13.463,
+      "end": 13.523,
+      "type": "word"
+    },
+    {
+      "text": "focus",
+      "start": 13.543,
+      "end": 13.823,
+      "type": "word"
+    },
+    {
+      "text": "on",
+      "start": 13.863,
+      "end": 13.944,
+      "type": "word"
+    },
+    {
+      "text": "that",
+      "start": 13.964,
+      "end": 14.144,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 14.184,
+      "end": 14.204,
+      "type": "word"
+    },
+    {
+      "text": "little",
+      "start": 14.264,
+      "end": 14.424,
+      "type": "word"
+    },
+    {
+      "text": "bit",
+      "start": 14.444,
+      "end": 14.584,
+      "type": "word"
+    },
+    {
+      "text": "too.",
+      "start": 14.624,
+      "end": 14.864,
+      "type": "word"
+    },
+    {
+      "text": "And",
+      "start": 15.345,
+      "end": 15.745,
+      "type": "word"
+    },
+    {
+      "text": "how",
+      "start": 16.085,
+      "end": 16.226,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 16.266,
+      "end": 16.366,
+      "type": "word"
+    },
+    {
+      "text": "use",
+      "start": 16.506,
+      "end": 16.606,
+      "type": "word"
+    },
+    {
+      "text": "them,",
+      "start": 16.646,
+      "end": 16.806,
+      "type": "word"
+    },
+    {
+      "text": "where",
+      "start": 16.926,
+      "end": 17.146,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 17.166,
+      "end": 17.267,
+      "type": "word"
+    },
+    {
+      "text": "can",
+      "start": 17.287,
+      "end": 17.407,
+      "type": "word"
+    },
+    {
+      "text": "use",
+      "start": 17.467,
+      "end": 17.567,
+      "type": "word"
+    },
+    {
+      "text": "them.",
+      "start": 17.587,
+      "end": 17.887,
+      "type": "word"
+    },
+    {
+      "text": "A",
+      "start": 17.987,
+      "end": 18.027,
+      "type": "word"
+    },
+    {
+      "text": "lot",
+      "start": 18.087,
+      "end": 18.247,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 18.267,
+      "end": 18.327,
+      "type": "word"
+    },
+    {
+      "text": "basic",
+      "start": 18.368,
+      "end": 18.828,
+      "type": "word"
+    },
+    {
+      "text": "stuff.",
+      "start": 18.868,
+      "end": 19.088,
+      "type": "word"
+    },
+    {
+      "text": "And",
+      "start": 19.128,
+      "end": 19.228,
+      "type": "word"
+    },
+    {
+      "text": "also,",
+      "start": 19.288,
+      "end": 19.509,
+      "type": "word"
+    },
+    {
+      "text": "what's",
+      "start": 19.549,
+      "end": 19.729,
+      "type": "word"
+    },
+    {
+      "text": "the",
+      "start": 19.749,
+      "end": 19.829,
+      "type": "word"
+    },
+    {
+      "text": "applications",
+      "start": 19.929,
+      "end": 20.549,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 20.61,
+      "end": 20.67,
+      "type": "word"
+    },
+    {
+      "text": "it?",
+      "start": 20.75,
+      "end": 20.81,
+      "type": "word"
+    },
+    {
+      "text": "Not",
+      "start": 21.09,
+      "end": 21.23,
+      "type": "word"
+    },
+    {
+      "text": "just",
+      "start": 21.25,
+      "end": 21.37,
+      "type": "word"
+    },
+    {
+      "text": "Bitcoin,",
+      "start": 21.43,
+      "end": 21.751,
+      "type": "word"
+    },
+    {
+      "text": "but",
+      "start": 21.771,
+      "end": 21.911,
+      "type": "word"
+    },
+    {
+      "text": "anything",
+      "start": 21.991,
+      "end": 22.311,
+      "type": "word"
+    },
+    {
+      "text": "else.",
+      "start": 22.371,
+      "end": 22.511,
+      "type": "word"
+    },
+    {
+      "text": "Because",
+      "start": 22.551,
+      "end": 22.771,
+      "type": "word"
+    },
+    {
+      "text": "in",
+      "start": 23.072,
+      "end": 23.132,
+      "type": "word"
+    },
+    {
+      "text": "this",
+      "start": 23.172,
+      "end": 23.352,
+      "type": "word"
+    },
+    {
+      "text": "course,",
+      "start": 23.452,
+      "end": 23.712,
+      "type": "word"
+    },
+    {
+      "text": "mainly,",
+      "start": 23.752,
+      "end": 24.053,
+      "type": "word"
+    },
+    {
+      "text": "I",
+      "start": 24.113,
+      "end": 24.173,
+      "type": "word"
+    },
+    {
+      "text": "know",
+      "start": 24.213,
+      "end": 24.373,
+      "type": "word"
+    },
+    {
+      "text": "a",
+      "start": 24.413,
+      "end": 24.453,
+      "type": "word"
+    },
+    {
+      "text": "lot",
+      "start": 24.513,
+      "end": 24.653,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 24.693,
+      "end": 24.733,
+      "type": "word"
+    },
+    {
+      "text": "you",
+      "start": 24.793,
+      "end": 24.953,
+      "type": "word"
+    },
+    {
+      "text": "are",
+      "start": 25.054,
+      "end": 25.174,
+      "type": "word"
+    },
+    {
+      "text": "here",
+      "start": 25.234,
+      "end": 25.434,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 25.494,
+      "end": 25.594,
+      "type": "word"
+    },
+    {
+      "text": "just",
+      "start": 25.634,
+      "end": 25.794,
+      "type": "word"
+    },
+    {
+      "text": "make",
+      "start": 25.894,
+      "end": 26.094,
+      "type": "word"
+    },
+    {
+      "text": "money",
+      "start": 26.175,
+      "end": 26.395,
+      "type": "word"
+    },
+    {
+      "text": "off",
+      "start": 26.455,
+      "end": 26.575,
+      "type": "word"
+    },
+    {
+      "text": "of",
+      "start": 26.615,
+      "end": 26.715,
+      "type": "word"
+    },
+    {
+      "text": "cryptocurrencies.",
+      "start": 26.755,
+      "end": 27.416,
+      "type": "word"
+    },
+    {
+      "text": "And",
+      "start": 27.436,
+      "end": 27.536,
+      "type": "word"
+    },
+    {
+      "text": "that's",
+      "start": 27.576,
+      "end": 27.756,
+      "type": "word"
+    },
+    {
+      "text": "what",
+      "start": 27.776,
+      "end": 27.856,
+      "type": "word"
+    },
+    {
+      "text": "we're",
+      "start": 27.876,
+      "end": 27.976,
+      "type": "word"
+    },
+    {
+      "text": "going",
+      "start": 27.996,
+      "end": 28.096,
+      "type": "word"
+    },
+    {
+      "text": "to",
+      "start": 28.116,
+      "end": 28.156,
+      "type": "word"
+    },
+    {
+      "text": "talk",
+      "start": 28.176,
+      "end": 28.296,
+      "type": "word"
+    },
+    {
+      "text": "about.",
+      "start": 28.336,
+      "end": 28.497,
+      "type": "word"
+    },
+    {
+      "text": "But",
+      "start": 28.557,
+      "end": 28.797,
+      "type": "word"
+    },
+    {
+      "text": "it's",
+      "start": 29.297,
+      "end": 29.417,
+      "type": "word"
+    },
+    {
+      "text": "important.",
+      "start": 29.478,
+      "end": 29.838,
+      "type": "word"
+    }
+  ]
+}

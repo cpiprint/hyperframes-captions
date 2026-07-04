@@ -1,0 +1,1053 @@
+{
+  "mode": "template",
+  "dna": "ink",
+  "template": "cinematic-cream",
+  "compiled_by": "make-cinematic.cjs",
+  "width": 960,
+  "height": 540,
+  "fps": 30,
+  "duration": 30.03,
+  "planes": {
+    "narr": {
+      "css": "top: 5%; left: 3%; width: 29%; text-align:center;"
+    },
+    "lockup-b2": {
+      "css": "top: 4.2%; left: 6%; width: 92%; text-align: center;"
+    }
+  },
+  "groups": [
+    {
+      "id": "b0-l0",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 0.071,
+      "out": 1.763,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.062*var(--h)); font-weight: 700; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "Hey",
+          "start": 0.251,
+          "end": 0.351,
+          "ti": 0
+        },
+        {
+          "text": "guys,",
+          "start": 0.371,
+          "end": 0.551,
+          "ti": 1
+        },
+        {
+          "text": "what's",
+          "start": 0.571,
+          "end": 0.732,
+          "ti": 2
+        },
+        {
+          "text": "going",
+          "start": 0.772,
+          "end": 0.972,
+          "ti": 3
+        },
+        {
+          "text": "on?",
+          "start": 1.032,
+          "end": 1.152,
+          "ti": 4
+        }
+      ]
+    },
+    {
+      "id": "b0-l1",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 1.032,
+      "out": 1.763,
+      "css": "position:absolute;left:0;right:0;top:126px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 1.212,
+          "end": 1.552,
+          "ti": 5
+        },
+        {
+          "text": "to",
+          "start": 1.572,
+          "end": 1.672,
+          "ti": 6
+        },
+        {
+          "text": "the",
+          "start": 1.692,
+          "end": 1.753,
+          "ti": 7
+        }
+      ]
+    },
+    {
+      "id": "b0-l2",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 1.743,
+      "out": 4.125,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.068*var(--h)); font-weight: 900; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "Neverlosing",
+          "start": 1.813,
+          "end": 2.333,
+          "ti": 8
+        },
+        {
+          "text": "Crypto",
+          "start": 2.393,
+          "end": 2.713,
+          "ti": 9
+        },
+        {
+          "text": "Formula.",
+          "start": 2.753,
+          "end": 3.174,
+          "ti": 10
+        }
+      ]
+    },
+    {
+      "id": "b1-l3",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 3.054,
+      "out": 4.125,
+      "css": "position:absolute;left:0;right:0;top:137px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "And",
+          "start": 3.234,
+          "end": 3.334,
+          "ti": 11
+        },
+        {
+          "text": "welcome",
+          "start": 3.414,
+          "end": 3.874,
+          "ti": 12
+        },
+        {
+          "text": "to",
+          "start": 3.894,
+          "end": 4.015,
+          "ti": 13
+        },
+        {
+          "text": "the",
+          "start": 4.035,
+          "end": 4.115,
+          "ti": 14
+        }
+      ]
+    },
+    {
+      "id": "b1-l4",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 4.105,
+      "out": 7.388,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.062*var(--h)); font-weight: 700; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "module",
+          "start": 4.215,
+          "end": 4.675,
+          "ti": 15
+        },
+        {
+          "text": "number",
+          "start": 4.875,
+          "end": 5.196,
+          "ti": 16
+        },
+        {
+          "text": "one.",
+          "start": 5.436,
+          "end": 5.556,
+          "ti": 17
+        }
+      ]
+    },
+    {
+      "id": "b1-l5",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 5.476,
+      "out": 7.388,
+      "css": "position:absolute;left:0;right:0;top:88px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "In",
+          "start": 5.656,
+          "end": 5.736,
+          "ti": 18
+        },
+        {
+          "text": "module",
+          "start": 5.816,
+          "end": 6.116,
+          "ti": 19
+        },
+        {
+          "text": "number",
+          "start": 6.136,
+          "end": 6.377,
+          "ti": 20
+        },
+        {
+          "text": "one,",
+          "start": 6.497,
+          "end": 6.617,
+          "ti": 21
+        }
+      ]
+    },
+    {
+      "id": "b1-l6",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 6.677,
+      "out": 7.388,
+      "css": "position:absolute;left:0;right:0;top:167px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "we're",
+          "start": 6.857,
+          "end": 6.957,
+          "ti": 22
+        },
+        {
+          "text": "going",
+          "start": 6.977,
+          "end": 7.097,
+          "ti": 23
+        },
+        {
+          "text": "to",
+          "start": 7.117,
+          "end": 7.177,
+          "ti": 24
+        },
+        {
+          "text": "start",
+          "start": 7.197,
+          "end": 7.378,
+          "ti": 25
+        }
+      ]
+    },
+    {
+      "id": "b1-l7",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 7.368,
+      "out": 8.649,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "with",
+          "start": 7.418,
+          "end": 7.518,
+          "ti": 26
+        },
+        {
+          "text": "some",
+          "start": 7.558,
+          "end": 7.678,
+          "ti": 27
+        },
+        {
+          "text": "basic",
+          "start": 7.758,
+          "end": 8.238,
+          "ti": 28
+        },
+        {
+          "text": "stuff.",
+          "start": 8.298,
+          "end": 8.639,
+          "ti": 29
+        }
+      ]
+    },
+    {
+      "id": "b2-l8",
+      "plane": "lockup-b2",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 8.579,
+      "out": 12.232,
+      "css": "position:absolute;top:0px;right:0px;left:auto;max-width:486px;text-align:right; font-size: calc(0.078 * var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "And",
+          "start": 8.759,
+          "end": 8.859,
+          "ti": 30
+        },
+        {
+          "text": "I'm",
+          "start": 8.919,
+          "end": 9.019,
+          "ti": 31
+        },
+        {
+          "text": "going",
+          "start": 9.039,
+          "end": 9.159,
+          "ti": 32
+        },
+        {
+          "text": "to",
+          "start": 9.179,
+          "end": 9.219,
+          "ti": 33
+        },
+        {
+          "text": "take",
+          "start": 9.239,
+          "end": 9.359,
+          "ti": 34
+        },
+        {
+          "text": "you",
+          "start": 9.379,
+          "end": 9.439,
+          "ti": 35
+        }
+      ]
+    },
+    {
+      "id": "b2-l9",
+      "plane": "lockup-b2",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 9.279,
+      "out": 12.232,
+      "css": "position:absolute;top:110px;right:0px;left:auto;max-width:486px;text-align:right; font-size: calc(0.078 * var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "through",
+          "start": 9.459,
+          "end": 9.62,
+          "ti": 36
+        },
+        {
+          "text": "some",
+          "start": 9.66,
+          "end": 9.76,
+          "ti": 37
+        },
+        {
+          "text": "basic",
+          "start": 9.8,
+          "end": 10.16,
+          "ti": 38
+        },
+        {
+          "text": "stuff.",
+          "start": 10.2,
+          "end": 10.58,
+          "ti": 39
+        }
+      ]
+    },
+    {
+      "id": "b2-l10",
+      "plane": "lockup-b2",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 10.761,
+      "out": 12.232,
+      "css": "position:absolute;top:221px;right:0px;left:auto;max-width:486px;text-align:right; font-size: calc(0.078 * var(--h)); font-weight: 700; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "What",
+          "start": 10.941,
+          "end": 11.101,
+          "ti": 40
+        },
+        {
+          "text": "is",
+          "start": 11.161,
+          "end": 11.241,
+          "ti": 41
+        }
+      ]
+    },
+    {
+      "id": "b3-l11",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 11.982,
+      "out": 15.065,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.065*var(--h)); font-weight: 700; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "Especially",
+          "start": 12.162,
+          "end": 12.622,
+          "ti": 43
+        },
+        {
+          "text": "Bitcoin,",
+          "start": 12.682,
+          "end": 13.203,
+          "ti": 44
+        }
+      ]
+    },
+    {
+      "id": "b3-l12",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 13.043,
+      "out": 15.065,
+      "css": "position:absolute;left:0;right:0;top:92px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "we're",
+          "start": 13.223,
+          "end": 13.323,
+          "ti": 45
+        },
+        {
+          "text": "going",
+          "start": 13.343,
+          "end": 13.443,
+          "ti": 46
+        },
+        {
+          "text": "to",
+          "start": 13.463,
+          "end": 13.523,
+          "ti": 47
+        },
+        {
+          "text": "focus",
+          "start": 13.543,
+          "end": 13.823,
+          "ti": 48
+        }
+      ]
+    },
+    {
+      "id": "b3-l13",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 13.683,
+      "out": 15.065,
+      "css": "position:absolute;left:0;right:0;top:170px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "on",
+          "start": 13.863,
+          "end": 13.944,
+          "ti": 49
+        },
+        {
+          "text": "that",
+          "start": 13.964,
+          "end": 14.144,
+          "ti": 50
+        },
+        {
+          "text": "a",
+          "start": 14.184,
+          "end": 14.204,
+          "ti": 51
+        },
+        {
+          "text": "little",
+          "start": 14.264,
+          "end": 14.424,
+          "ti": 52
+        },
+        {
+          "text": "bit",
+          "start": 14.444,
+          "end": 14.584,
+          "ti": 53
+        },
+        {
+          "text": "too.",
+          "start": 14.624,
+          "end": 14.864,
+          "ti": 54
+        }
+      ]
+    },
+    {
+      "id": "b4-l14",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 15.165,
+      "out": 19.098,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "And",
+          "start": 15.345,
+          "end": 15.745,
+          "ti": 55
+        },
+        {
+          "text": "how",
+          "start": 16.085,
+          "end": 16.226,
+          "ti": 56
+        },
+        {
+          "text": "to",
+          "start": 16.266,
+          "end": 16.366,
+          "ti": 57
+        },
+        {
+          "text": "use",
+          "start": 16.506,
+          "end": 16.606,
+          "ti": 58
+        },
+        {
+          "text": "them,",
+          "start": 16.646,
+          "end": 16.806,
+          "ti": 59
+        }
+      ]
+    },
+    {
+      "id": "b4-l15",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 16.746,
+      "out": 19.098,
+      "css": "position:absolute;left:0;right:0;top:79px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "where",
+          "start": 16.926,
+          "end": 17.146,
+          "ti": 60
+        },
+        {
+          "text": "you",
+          "start": 17.166,
+          "end": 17.267,
+          "ti": 61
+        },
+        {
+          "text": "can",
+          "start": 17.287,
+          "end": 17.407,
+          "ti": 62
+        },
+        {
+          "text": "use",
+          "start": 17.467,
+          "end": 17.567,
+          "ti": 63
+        },
+        {
+          "text": "them.",
+          "start": 17.587,
+          "end": 17.887,
+          "ti": 64
+        }
+      ]
+    },
+    {
+      "id": "b4-l16",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 17.807,
+      "out": 19.098,
+      "css": "position:absolute;left:0;right:0;top:157px; font-size: calc(0.065*var(--h)); font-weight: 700; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "A",
+          "start": 17.987,
+          "end": 18.027,
+          "ti": 65
+        },
+        {
+          "text": "lot",
+          "start": 18.087,
+          "end": 18.247,
+          "ti": 66
+        },
+        {
+          "text": "of",
+          "start": 18.267,
+          "end": 18.327,
+          "ti": 67
+        },
+        {
+          "text": "basic",
+          "start": 18.368,
+          "end": 18.828,
+          "ti": 68
+        },
+        {
+          "text": "stuff.",
+          "start": 18.868,
+          "end": 19.088,
+          "ti": 69
+        }
+      ]
+    },
+    {
+      "id": "b5-l17",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 19.078,
+      "out": 21.761,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "And",
+          "start": 19.128,
+          "end": 19.228,
+          "ti": 70
+        },
+        {
+          "text": "also,",
+          "start": 19.288,
+          "end": 19.509,
+          "ti": 71
+        },
+        {
+          "text": "what's",
+          "start": 19.549,
+          "end": 19.729,
+          "ti": 72
+        },
+        {
+          "text": "the",
+          "start": 19.749,
+          "end": 19.829,
+          "ti": 73
+        }
+      ]
+    },
+    {
+      "id": "b5-l18",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 19.749,
+      "out": 21.761,
+      "css": "position:absolute;left:0;right:0;top:79px; font-size: calc(0.065*var(--h)); font-weight: 700; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "applications",
+          "start": 19.929,
+          "end": 20.549,
+          "ti": 74
+        },
+        {
+          "text": "of",
+          "start": 20.61,
+          "end": 20.67,
+          "ti": 75
+        },
+        {
+          "text": "it?",
+          "start": 20.75,
+          "end": 20.81,
+          "ti": 76
+        }
+      ]
+    },
+    {
+      "id": "b5-l19",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 20.91,
+      "out": 21.761,
+      "css": "position:absolute;left:0;right:0;top:170px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "Not",
+          "start": 21.09,
+          "end": 21.23,
+          "ti": 77
+        },
+        {
+          "text": "just",
+          "start": 21.25,
+          "end": 21.37,
+          "ti": 78
+        },
+        {
+          "text": "Bitcoin,",
+          "start": 21.43,
+          "end": 21.751,
+          "ti": 79
+        }
+      ]
+    },
+    {
+      "id": "b5-l20",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 21.741,
+      "out": 24.963,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.065*var(--h)); font-weight: 700; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "but",
+          "start": 21.771,
+          "end": 21.911,
+          "ti": 80
+        },
+        {
+          "text": "anything",
+          "start": 21.991,
+          "end": 22.311,
+          "ti": 81
+        },
+        {
+          "text": "else.",
+          "start": 22.371,
+          "end": 22.511,
+          "ti": 82
+        }
+      ]
+    },
+    {
+      "id": "b6-l21",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 22.371,
+      "out": 24.963,
+      "css": "position:absolute;left:0;right:0;top:92px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "Because",
+          "start": 22.551,
+          "end": 22.771,
+          "ti": 83
+        },
+        {
+          "text": "in",
+          "start": 23.072,
+          "end": 23.132,
+          "ti": 84
+        },
+        {
+          "text": "this",
+          "start": 23.172,
+          "end": 23.352,
+          "ti": 85
+        },
+        {
+          "text": "course,",
+          "start": 23.452,
+          "end": 23.712,
+          "ti": 86
+        },
+        {
+          "text": "mainly,",
+          "start": 23.752,
+          "end": 24.053,
+          "ti": 87
+        }
+      ]
+    },
+    {
+      "id": "b6-l22",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 23.933,
+      "out": 24.963,
+      "css": "position:absolute;left:0;right:0;top:170px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "I",
+          "start": 24.113,
+          "end": 24.173,
+          "ti": 88
+        },
+        {
+          "text": "know",
+          "start": 24.213,
+          "end": 24.373,
+          "ti": 89
+        },
+        {
+          "text": "a",
+          "start": 24.413,
+          "end": 24.453,
+          "ti": 90
+        },
+        {
+          "text": "lot",
+          "start": 24.513,
+          "end": 24.653,
+          "ti": 91
+        },
+        {
+          "text": "of",
+          "start": 24.693,
+          "end": 24.733,
+          "ti": 92
+        },
+        {
+          "text": "you",
+          "start": 24.793,
+          "end": 24.953,
+          "ti": 93
+        }
+      ]
+    },
+    {
+      "id": "b6-l23",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 24.943,
+      "out": 27.426,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "are",
+          "start": 25.054,
+          "end": 25.174,
+          "ti": 94
+        },
+        {
+          "text": "here",
+          "start": 25.234,
+          "end": 25.434,
+          "ti": 95
+        },
+        {
+          "text": "to",
+          "start": 25.494,
+          "end": 25.594,
+          "ti": 96
+        },
+        {
+          "text": "just",
+          "start": 25.634,
+          "end": 25.794,
+          "ti": 97
+        },
+        {
+          "text": "make",
+          "start": 25.894,
+          "end": 26.094,
+          "ti": 98
+        },
+        {
+          "text": "money",
+          "start": 26.175,
+          "end": 26.395,
+          "ti": 99
+        }
+      ]
+    },
+    {
+      "id": "b6-l24",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 26.275,
+      "out": 27.426,
+      "css": "position:absolute;left:0;right:0;top:79px; font-size: calc(0.068*var(--h)); font-weight: 900; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "off",
+          "start": 26.455,
+          "end": 26.575,
+          "ti": 100
+        },
+        {
+          "text": "of",
+          "start": 26.615,
+          "end": 26.715,
+          "ti": 101
+        },
+        {
+          "text": "cryptocurrencies.",
+          "start": 26.755,
+          "end": 27.416,
+          "ti": 102
+        }
+      ]
+    },
+    {
+      "id": "b7-l25",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 27.406,
+      "out": 28.507,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "And",
+          "start": 27.436,
+          "end": 27.536,
+          "ti": 103
+        },
+        {
+          "text": "that's",
+          "start": 27.576,
+          "end": 27.756,
+          "ti": 104
+        },
+        {
+          "text": "what",
+          "start": 27.776,
+          "end": 27.856,
+          "ti": 105
+        },
+        {
+          "text": "we're",
+          "start": 27.876,
+          "end": 27.976,
+          "ti": 106
+        }
+      ]
+    },
+    {
+      "id": "b7-l26",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 27.816,
+      "out": 28.507,
+      "css": "position:absolute;left:0;right:0;top:79px; font-size: calc(0.055*var(--h)); font-weight: 500; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "going",
+          "start": 27.996,
+          "end": 28.096,
+          "ti": 107
+        },
+        {
+          "text": "to",
+          "start": 28.116,
+          "end": 28.156,
+          "ti": 108
+        },
+        {
+          "text": "talk",
+          "start": 28.176,
+          "end": 28.296,
+          "ti": 109
+        },
+        {
+          "text": "about.",
+          "start": 28.336,
+          "end": 28.497,
+          "ti": 110
+        }
+      ]
+    },
+    {
+      "id": "b7-l27",
+      "plane": "narr",
+      "layer": "bg",
+      "tone": "soft",
+      "allow_overlap": true,
+      "in": 28.487,
+      "out": 29.98,
+      "css": "position:absolute;left:0;right:0;top:0px; font-size: calc(0.068*var(--h)); font-weight: 900; mix-blend-mode: normal; text-shadow: 0 1px 6px rgba(0,0,0,.65), 0 2px 16px rgba(0,0,0,.4);",
+      "words": [
+        {
+          "text": "But",
+          "start": 28.557,
+          "end": 28.797,
+          "ti": 111
+        },
+        {
+          "text": "it's",
+          "start": 29.297,
+          "end": 29.417,
+          "ti": 112
+        },
+        {
+          "text": "important.",
+          "start": 29.478,
+          "end": 29.838,
+          "ti": 113
+        }
+      ]
+    },
+    {
+      "id": "h-2",
+      "hero": true,
+      "plane": "lockup-b2",
+      "layer": "bg",
+      "tone": "present",
+      "allow_overlap": true,
+      "in": 11.281,
+      "out": 12.232,
+      "css": "position:absolute;left:0;right:0;top:284px; text-align:center; font-size: calc(0.177 * var(--h)); font-weight: 900; white-space: nowrap;",
+      "words": [
+        {
+          "text": "CRYPTOCURRENCY",
+          "start": 11.301,
+          "end": 12.082,
+          "ti": 42
+        }
+      ]
+    }
+  ]
+}

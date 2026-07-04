@@ -1,0 +1,411 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 25,
+  "grid": {
+    "cols": 48,
+    "rows": 27
+  },
+  "coverage": 84,
+  "subject": {
+    "colMinPct": 0,
+    "colMaxPct": 91.7,
+    "clearerSide": "right"
+  },
+  "zones": {
+    "largest": {
+      "xPct": 93.8,
+      "yPct": 0,
+      "wPct": 6.3,
+      "hPct": 100,
+      "areaPct": 6.3,
+      "px": {
+        "x": 1800,
+        "y": 0,
+        "w": 120,
+        "h": 1080
+      },
+      "meanLuma": 176,
+      "bright": false,
+      "peakLuma": 211
+    },
+    "left": {
+      "xPct": 0,
+      "yPct": 7.4,
+      "wPct": 8.3,
+      "hPct": 18.5,
+      "areaPct": 1.5,
+      "px": {
+        "x": 0,
+        "y": 80,
+        "w": 160,
+        "h": 200
+      },
+      "meanLuma": 132,
+      "bright": false,
+      "peakLuma": 243
+    },
+    "right": {
+      "xPct": 93.8,
+      "yPct": 0,
+      "wPct": 6.3,
+      "hPct": 100,
+      "areaPct": 6.3,
+      "px": {
+        "x": 1800,
+        "y": 0,
+        "w": 120,
+        "h": 1080
+      },
+      "meanLuma": 176,
+      "bright": false,
+      "peakLuma": 211
+    },
+    "top": {
+      "xPct": 93.8,
+      "yPct": 0,
+      "wPct": 6.3,
+      "hPct": 37,
+      "areaPct": 2.3,
+      "px": {
+        "x": 1800,
+        "y": 0,
+        "w": 120,
+        "h": 400
+      },
+      "meanLuma": 212,
+      "bright": true,
+      "peakLuma": 245
+    },
+    "hugLeft": null,
+    "hugRight": null
+  },
+  "heroAnchor": {
+    "centerXPct": 45.8,
+    "plane": {
+      "xPct": 2,
+      "yPct": 12,
+      "wPct": 92,
+      "align": "center"
+    },
+    "bandLuma": 154,
+    "washoutRisk": false,
+    "note": "Place the ONE big hero here (centered on the subject); the head/torso occludes its middle (~30-55%) — that is the embed. Do NOT put the hero in a clean zone."
+  },
+  "heroBands": {
+    "feasible": false,
+    "best": {
+      "topPct": 0,
+      "occPct": 73.9,
+      "bgLuma": 128
+    },
+    "profile": [
+      {
+        "topPct": 0,
+        "occPct": 73.9,
+        "bgLuma": 128
+      },
+      {
+        "topPct": 3.7,
+        "occPct": 73.9,
+        "bgLuma": 124
+      },
+      {
+        "topPct": 7.4,
+        "occPct": 77.8,
+        "bgLuma": 120
+      },
+      {
+        "topPct": 11.1,
+        "occPct": 82.4,
+        "bgLuma": 116
+      },
+      {
+        "topPct": 14.8,
+        "occPct": 86.4,
+        "bgLuma": 111
+      },
+      {
+        "topPct": 18.5,
+        "occPct": 88.1,
+        "bgLuma": 107
+      },
+      {
+        "topPct": 22.2,
+        "occPct": 90.3,
+        "bgLuma": 102
+      },
+      {
+        "topPct": 25.9,
+        "occPct": 92.6,
+        "bgLuma": 99
+      },
+      {
+        "topPct": 29.6,
+        "occPct": 94.3,
+        "bgLuma": 96
+      },
+      {
+        "topPct": 33.3,
+        "occPct": 95.5,
+        "bgLuma": 95
+      },
+      {
+        "topPct": 37,
+        "occPct": 95.5,
+        "bgLuma": 94
+      },
+      {
+        "topPct": 40.7,
+        "occPct": 94.3,
+        "bgLuma": 94
+      },
+      {
+        "topPct": 44.4,
+        "occPct": 94.3,
+        "bgLuma": 94
+      },
+      {
+        "topPct": 48.1,
+        "occPct": 94.3,
+        "bgLuma": 94
+      },
+      {
+        "topPct": 51.9,
+        "occPct": 94.9,
+        "bgLuma": 96
+      },
+      {
+        "topPct": 55.6,
+        "occPct": 95.5,
+        "bgLuma": 97
+      },
+      {
+        "topPct": 59.3,
+        "occPct": 96,
+        "bgLuma": 99
+      },
+      {
+        "topPct": 63,
+        "occPct": 96.6,
+        "bgLuma": 100
+      },
+      {
+        "topPct": 66.7,
+        "occPct": 97.2,
+        "bgLuma": 101
+      },
+      {
+        "topPct": 70.4,
+        "occPct": 97.2,
+        "bgLuma": 102
+      },
+      {
+        "topPct": 74.1,
+        "occPct": 96.6,
+        "bgLuma": 102
+      },
+      {
+        "topPct": 77.8,
+        "occPct": 96,
+        "bgLuma": 103
+      },
+      {
+        "topPct": 81.5,
+        "occPct": 94.9,
+        "bgLuma": 103
+      },
+      {
+        "topPct": 85.2,
+        "occPct": 93.8,
+        "bgLuma": 102
+      }
+    ]
+  },
+  "recommendation": "fg",
+  "palette": {
+    "dominant": [
+      {
+        "hex": "#d3ecee",
+        "sharePct": 20.7
+      },
+      {
+        "hex": "#f4fcfc",
+        "sharePct": 20.2
+      },
+      {
+        "hex": "#69665b",
+        "sharePct": 19.7
+      }
+    ],
+    "accentSuggestion": "#647fc7",
+    "temperature": "cool"
+  },
+  "optics": {
+    "bgSharpness": 47.19,
+    "subjSharpness": 59.16,
+    "sharpnessRatio": 0.798,
+    "suggestedTextBlurPx": 0.5
+  },
+  "lighting": {
+    "lightFrom": "right",
+    "shadow": {
+      "dx": -4,
+      "dy": 4
+    }
+  },
+  "windows": [
+    {
+      "in": 0.03,
+      "out": 1.8,
+      "text": "The future of video editing is here.",
+      "coverage": 78.1,
+      "recommendation": "fg",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 89.6,
+          "yPct": 0,
+          "wPct": 10.4,
+          "hPct": 100,
+          "areaPct": 10.4,
+          "px": {
+            "x": 1720,
+            "y": 0,
+            "w": 200,
+            "h": 1080
+          },
+          "meanLuma": 189,
+          "bright": true,
+          "peakLuma": 213
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 7.4,
+          "wPct": 8.3,
+          "hPct": 18.5,
+          "areaPct": 1.5,
+          "px": {
+            "x": 0,
+            "y": 80,
+            "w": 160,
+            "h": 200
+          },
+          "meanLuma": 121,
+          "bright": false,
+          "peakLuma": 230
+        },
+        "right": {
+          "xPct": 89.6,
+          "yPct": 0,
+          "wPct": 10.4,
+          "hPct": 100,
+          "areaPct": 10.4,
+          "px": {
+            "x": 1720,
+            "y": 0,
+            "w": 200,
+            "h": 1080
+          },
+          "meanLuma": 189,
+          "bright": true,
+          "peakLuma": 213
+        },
+        "top": {
+          "xPct": 89.6,
+          "yPct": 0,
+          "wPct": 10.4,
+          "hPct": 37,
+          "areaPct": 3.9,
+          "px": {
+            "x": 1720,
+            "y": 0,
+            "w": 200,
+            "h": 400
+          },
+          "meanLuma": 218,
+          "bright": true,
+          "peakLuma": 243
+        },
+        "hugLeft": null,
+        "hugRight": null
+      }
+    },
+    {
+      "in": 2.12,
+      "out": 7.67,
+      "text": "Hyperframes makes it possible to create cinemati",
+      "coverage": 76.9,
+      "recommendation": "fg",
+      "clearerSide": "right",
+      "zones": {
+        "largest": {
+          "xPct": 93.8,
+          "yPct": 0,
+          "wPct": 6.3,
+          "hPct": 100,
+          "areaPct": 6.3,
+          "px": {
+            "x": 1800,
+            "y": 0,
+            "w": 120,
+            "h": 1080
+          },
+          "meanLuma": 175,
+          "bright": false,
+          "peakLuma": 211
+        },
+        "left": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 12.5,
+          "hPct": 40.7,
+          "areaPct": 5.1,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 240,
+            "h": 440
+          },
+          "meanLuma": 127,
+          "bright": false,
+          "peakLuma": 240
+        },
+        "right": {
+          "xPct": 93.8,
+          "yPct": 0,
+          "wPct": 6.3,
+          "hPct": 100,
+          "areaPct": 6.3,
+          "px": {
+            "x": 1800,
+            "y": 0,
+            "w": 120,
+            "h": 1080
+          },
+          "meanLuma": 175,
+          "bright": false,
+          "peakLuma": 211
+        },
+        "top": {
+          "xPct": 0,
+          "yPct": 0,
+          "wPct": 12.5,
+          "hPct": 37,
+          "areaPct": 4.6,
+          "px": {
+            "x": 0,
+            "y": 0,
+            "w": 240,
+            "h": 400
+          },
+          "meanLuma": 129,
+          "bright": false,
+          "peakLuma": 241
+        },
+        "hugLeft": null,
+        "hugRight": null
+      }
+    }
+  ]
+}

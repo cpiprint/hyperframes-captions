@@ -1,0 +1,81 @@
+{
+  "dna": "ink",
+  "width": 960,
+  "height": 540,
+  "fps": 30,
+  "planes": {
+    "narr": "top: 5%; left: 3%; width: 29%;",
+    "hero": null
+  },
+  "blocks": [
+    {
+      "plane": "narr",
+      "lines": [
+        { "words": ["Hey", "guys,", "what's", "going", "on?"], "css": "font-size: calc(0.062*var(--h)); font-weight: 700;" },
+        { "words": ["Welcome", "to", "the"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["Neverlosing", "Crypto", "Formula."], "css": "font-size: calc(0.068*var(--h)); font-weight: 900;" }
+      ]
+    },
+    {
+      "plane": "narr",
+      "lines": [
+        { "words": ["And", "welcome", "to", "the"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["module", "number", "one."], "css": "font-size: calc(0.062*var(--h)); font-weight: 700;" },
+        { "words": ["In", "module", "number", "one,"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["we're", "going", "to", "start"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["with", "some", "basic", "stuff."], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" }
+      ]
+    },
+    {
+      "plane": "narr",
+      "lines": [
+        { "words": ["And", "I'm", "going", "to", "take", "you"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["through", "some", "basic", "stuff."], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["What", "is"], "css": "font-size: calc(0.062*var(--h)); font-weight: 700;" },
+        { "words": ["cryptocurrency?"], "hero": true, "text": "CRYPTOCURRENCY", "css": "font-size: calc(0.30*var(--h)); font-weight: 900;" }
+      ]
+    },
+    {
+      "plane": "narr",
+      "lines": [
+        { "words": ["Especially", "Bitcoin,"], "css": "font-size: calc(0.065*var(--h)); font-weight: 700;" },
+        { "words": ["we're", "going", "to", "focus"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["on", "that", "a", "little", "bit", "too."], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" }
+      ]
+    },
+    {
+      "plane": "narr",
+      "lines": [
+        { "words": ["And", "how", "to", "use", "them,"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["where", "you", "can", "use", "them."], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["A", "lot", "of", "basic", "stuff."], "css": "font-size: calc(0.065*var(--h)); font-weight: 700;" }
+      ]
+    },
+    {
+      "plane": "narr",
+      "lines": [
+        { "words": ["And", "also,", "what's", "the"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["applications", "of", "it?"], "css": "font-size: calc(0.065*var(--h)); font-weight: 700;" },
+        { "words": ["Not", "just", "Bitcoin,"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["but", "anything", "else."], "css": "font-size: calc(0.065*var(--h)); font-weight: 700;" }
+      ]
+    },
+    {
+      "plane": "narr",
+      "lines": [
+        { "words": ["Because", "in", "this", "course,", "mainly,"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["I", "know", "a", "lot", "of", "you"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["are", "here", "to", "just", "make", "money"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["off", "of", "cryptocurrencies."], "css": "font-size: calc(0.068*var(--h)); font-weight: 900;" }
+      ]
+    },
+    {
+      "plane": "narr",
+      "lines": [
+        { "words": ["And", "that's", "what", "we're"], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["going", "to", "talk", "about."], "css": "font-size: calc(0.055*var(--h)); font-weight: 500;" },
+        { "words": ["But", "it's", "important."], "css": "font-size: calc(0.068*var(--h)); font-weight: 900;" }
+      ]
+    }
+  ]
+}
