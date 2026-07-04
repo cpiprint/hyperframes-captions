@@ -31,6 +31,16 @@
 
 HyperFrames is an open-source framework for turning HTML, CSS, media, and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents with skills, or as the rendering core behind hosted authoring workflows.
 
+---
+
+> **This fork** ships the [`embedded-captions`](skills/embedded-captions/) skill and a verified end-to-end pipeline for adding cinematic captions to talking-head videos — matte occlusion, WhisperX transcription, and scene-parameterized DNA identities.
+>
+> - **Pipeline guide →** [`PIPELINE.md`](PIPELINE.md)
+> - **Example project →** [`crypto-intro/`](crypto-intro/) — 30s talking-head, `ink` DNA, 960×540 @ 30fps, `final.mp4` 9.4 MB
+> - **Skill →** [`skills/embedded-captions/SKILL.md`](skills/embedded-captions/SKILL.md)
+
+---
+
 ## Quick Start
 
 ### With an AI coding agent
